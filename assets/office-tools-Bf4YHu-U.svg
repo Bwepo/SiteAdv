@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gold" x2=".75" y2="1">
+      <stop stop-color="#fff4c1"/><stop offset=".45" stop-color="#f7cb72"/><stop offset="1" stop-color="#c68131"/>
+    </linearGradient>
+    <linearGradient id="paper" x2=".75" y2="1">
+      <stop stop-color="#fff"/><stop offset=".5" stop-color="#f1f6fe"/><stop offset="1" stop-color="#aabfd8"/>
+    </linearGradient>
+    <linearGradient id="blue" x2=".7" y2="1">
+      <stop stop-color="#b5e3ff"/><stop offset=".5" stop-color="#649cf7"/><stop offset="1" stop-color="#2954ad"/>
+    </linearGradient>
+    <linearGradient id="mint" x2=".7" y2="1">
+      <stop stop-color="#acffed"/><stop offset=".5" stop-color="#3fc8ae"/><stop offset="1" stop-color="#087869"/>
+    </linearGradient>
+    <linearGradient id="violet" x2=".8" y2="1">
+      <stop stop-color="#f4d7ff"/><stop offset=".5" stop-color="#af91ed"/><stop offset="1" stop-color="#6244ac"/>
+    </linearGradient>
+    <linearGradient id="coral" x2=".7" y2="1">
+      <stop stop-color="#ffd8ae"/><stop offset=".4" stop-color="#ff886a"/><stop offset="1" stop-color="#b83b43"/>
+    </linearGradient>
+    <linearGradient id="ink" x2="0" y2="1">
+      <stop stop-color="#43617c"/><stop offset="1" stop-color="#122a46"/>
+    </linearGradient>
+  </defs>
+  <symbol id="dashboard" viewBox="0 0 48 48">
+    <g transform="rotate(-5 24 24)">
+      <g fill="#986138">
+        <rect x="4" y="6" width="18" height="20" rx="5"/><rect x="26" y="6" width="18" height="14" rx="5"/>
+        <rect x="4" y="30" width="18" height="15" rx="5"/><rect x="26" y="24" width="18" height="21" rx="5"/>
+      </g>
+      <g fill="url(#gold)" stroke="#fff8cf" stroke-width=".8">
+        <rect x="4" y="4" width="18" height="20" rx="5"/><rect x="26" y="4" width="18" height="14" rx="5"/>
+        <rect x="4" y="28" width="18" height="15" rx="5"/><rect x="26" y="22" width="18" height="21" rx="5" fill="url(#paper)"/>
+      </g>
+    </g>
+  </symbol>
+  <symbol id="projetos" viewBox="0 0 48 48">
+    <path d="M4 35V13Q4 8 9 8h10l5 5h15q4 0 4 5v17z" fill="#ba7330" stroke="#ffd78a" stroke-width="2"/>
+    <rect x="9" y="11" width="29" height="18" rx="3" transform="rotate(-7 24 20)" fill="url(#paper)"/>
+    <path d="M4 19h38q5 0 4 5l-3 13q-1 4-6 4H10q-4 0-5-4L2 24q-1-5 2-5" fill="#905324"/>
+    <path d="M5 18h37q5 0 4 5l-3 11q-1 4-6 4H10q-4 0-5-4L2 23q-1-5 3-5" fill="url(#gold)" stroke="#fff2c4"/>
+    <rect x="10" y="24" width="12" height="3" rx="1.5" fill="#fff5d1"/>
+  </symbol>
+  <symbol id="processos" viewBox="0 0 48 48">
+    <g fill="none" stroke="url(#gold)" stroke-width="3" stroke-linecap="round">
+      <path d="M3 25l7-13 7 13m14 0 7-13 7 13" stroke-width="2"/>
+      <path d="M24 6v31M6 11q18 5 36 0" stroke-width="4"/>
+    </g>
+    <path fill="url(#gold)" d="M1 24h18a9 9 0 0 1-18 0m28 0h18a9 9 0 0 1-18 0M12 42q2-7 12-7t12 7z"/>
+    <circle cx="24" cy="9" r="5" fill="url(#gold)"/>
+    <path d="M2 24h16m12 0h16M13 41h22" fill="none" stroke="#ffeab6" stroke-width="2"/>
+  </symbol>
+  <symbol id="clientes" viewBox="0 0 48 48">
+    <circle cx="34" cy="16" r="8" fill="url(#gold)"/>
+    <path d="M22 37a12 12 0 0 1 24 0q0 4-12 4t-12-4" fill="url(#gold)"/>
+    <circle cx="17" cy="14" r="10" fill="url(#blue)" stroke="#c9eaff"/>
+    <path d="M2 38c0-16 30-17 30 0q0 5-15 5T2 38" fill="url(#blue)" stroke="#badfff"/>
+  </symbol>
+  <symbol id="agenda" viewBox="0 0 48 48">
+    <g transform="rotate(-6 24 24)">
+      <rect x="4" y="10" width="40" height="35" rx="8" fill="#647e9e"/>
+      <rect x="4" y="7" width="40" height="35" rx="8" fill="url(#paper)" stroke="white"/>
+      <path fill="url(#coral)" d="M4 18v-4a7 7 0 0 1 7-7h26a7 7 0 0 1 7 7v4z"/>
+      <path d="M14 5v6m20-6v6" stroke="#ffe8be" stroke-width="5" stroke-linecap="round"/>
+      <path fill="none" d="M12 25h1m9 0h1m9 0h1M12 34h1m9 0h1" stroke="#465b7a" stroke-width="5.5" stroke-linecap="round"/>
+      <circle cx="33" cy="34" r="5" fill="url(#coral)"/>
+    </g>
+  </symbol>
+  <symbol id="tarefas" viewBox="0 0 48 48">
+    <g transform="rotate(-6 24 24)">
+      <rect x="6" y="5" width="36" height="40" rx="8" fill="#15665c"/>
+      <rect x="6" y="3" width="36" height="39" rx="8" fill="url(#mint)" stroke="#b6ffea"/>
+      <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+        <path d="m12 14 3 3 5-6m-8 17 3 3 5-6" stroke="#fff" stroke-width="3.5"/>
+        <path d="M26 15h9m-9 14h9" stroke="#115d58" stroke-width="4"/>
+      </g>
+    </g>
+  </symbol>
+  <symbol id="followup" viewBox="0 0 48 48">
+    <rect x="6" y="6" width="34" height="39" rx="6" fill="url(#violet)" stroke="#e7d2ff"/>
+    <rect x="10" y="9" width="26" height="30" rx="3" fill="url(#paper)"/>
+    <rect x="15" y="3" width="16" height="9" rx="4" fill="url(#gold)"/>
+    <path d="M15 19h14m-14 7h9" stroke="#687a98" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="35" cy="33" r="11" fill="url(#mint)" stroke="#c1ffdf"/>
+    <path d="m30 33 4 4 6-8" fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="bosi" viewBox="0 0 48 48">
+    <path d="M5 42V10l23-7v39z" fill="url(#paper)" stroke="#fff"/>
+    <path d="M26 42V16l16 5v21z" fill="url(#gold)" stroke="#ffeab6"/>
+    <path d="M12 15v20m8-22v22" stroke="#627f9e" stroke-dasharray="5 3" stroke-width="4"/>
+    <path d="M34 23v15" stroke="#9a5c27" stroke-dasharray="5 3" stroke-width="5"/>
+    <rect x="2" y="40" width="44" height="4" rx="2" fill="url(#paper)"/>
+  </symbol>
+  <symbol id="financeiro" viewBox="0 0 48 48">
+    <path d="M4 31V16Q4 9 10 9l25-5q5-1 5 6v17z" fill="#965926" stroke="#ffda8e"/>
+    <rect x="10" y="10" width="27" height="14" rx="2" transform="rotate(-9 23 17)" fill="url(#paper)"/>
+    <rect x="3" y="14" width="40" height="28" rx="7" fill="url(#mint)" stroke="#affdea"/>
+    <rect x="26" y="21" width="20" height="14" rx="5" fill="url(#gold)" stroke="#ffefc9"/>
+    <circle cx="33" cy="28" r="3" fill="#774129"/>
+  </symbol>
+  <symbol id="indicadores" viewBox="0 0 48 48">
+    <g stroke-width=".8">
+      <rect x="4" y="27" width="11" height="16" rx="3" fill="url(#blue)" stroke="#d1ecff"/>
+      <rect x="19" y="20" width="11" height="23" rx="3" fill="url(#violet)" stroke="#eee6ff"/>
+      <rect x="34" y="10" width="11" height="33" rx="3" fill="url(#mint)" stroke="#cafff5"/>
+    </g>
+    <path d="m5 19 9-8 5 2 10-9m-8 0h8v8" stroke="#ffdf9e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+  </symbol>
+  <symbol id="documentos" viewBox="0 0 48 48">
+    <path d="M7 10q0-5 5-5h16l10 10v23q0 5-5 5H12q-5 0-5-5z" fill="url(#paper)" stroke="#fff"/>
+    <path d="m28 5 10 10h-7q-3 0-3-3" fill="url(#blue)"/>
+    <path d="M14 20h14M14 27h9" stroke="#617b9b" stroke-width="3" stroke-linecap="round"/>
+    <path d="m22 40 2-9 15-16q6-3 7 5L30 37z" fill="url(#gold)" stroke="#fdf3cf"/>
+    <path d="m24 31 6 6-8 3z" fill="#38445f"/>
+  </symbol>
+  <symbol id="prazos" viewBox="0 0 48 48">
+    <g transform="rotate(6 24 24)">
+      <rect x="6" y="4" width="36" height="41" rx="6" fill="url(#ink)" stroke="#a8c0e4" stroke-width="2"/>
+      <rect x="11" y="9" width="26" height="9" rx="2" fill="url(#mint)"/>
+      <path d="M14 25h1m8 0h1m-10 10h1m8 0h1" stroke="#ebf4ff" stroke-width="6" stroke-linecap="round"/>
+      <rect x="30" y="22" width="7" height="16" rx="3" fill="url(#coral)"/>
+    </g>
+  </symbol>
+  <symbol id="radar-tributario" viewBox="0 0 48 48">
+    <circle cx="24" cy="24" r="21" fill="url(#ink)" stroke="url(#paper)" stroke-width="2.4"/>
+    <path d="M24 24 9 10A21 21 0 0 1 39 9z" fill="url(#mint)"/>
+    <circle cx="24" cy="24" r="13" fill="none" stroke="#8ce8de" stroke-width="2"/>
+    <path d="M24 24 39 9" stroke="#dbfff3" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="24" cy="24" r="4" fill="#f9ffed"/>
+    <circle cx="34" cy="32" r="5" fill="url(#gold)"/>
+  </symbol>
+  <symbol id="manual" viewBox="0 0 48 48">
+    <path d="M2 10h44v30q-10-2-22 3Q12 38 2 40z" fill="url(#blue)" stroke="#a5cdfa"/>
+    <path d="M5 6q10-1 19 4 9-5 19-4v29q-11-1-19 4-9-5-19-4z" fill="url(#paper)" stroke="#fff"/>
+    <path d="M24 10v29" stroke="#8ba0c1" stroke-width="2"/>
+    <path d="M10 14l8 2m-8 6 8 2" stroke="#536d94" stroke-width="3" stroke-linecap="round"/>
+    <path d="M30 8v18l4-5 4 3V6z" fill="url(#coral)"/>
+  </symbol>
+  <symbol id="blog" viewBox="0 0 48 48">
+    <circle cx="24" cy="24" r="21" fill="url(#blue)" stroke="#c2e8ff"/>
+    <g stroke="#deefff" fill="none" stroke-width="2.3">
+      <ellipse cx="24" cy="24" rx="10" ry="21"/>
+      <path d="M4 17q20 4 40 0M4 31q20-4 40 0"/>
+    </g>
+  </symbol>
+  <symbol id="configuracoes" viewBox="0 0 48 48">
+    <g fill="url(#paper)" stroke="url(#paper)" stroke-width="10" stroke-linejoin="round">
+      <path d="M19 8 11 16l-3 8 3 8 8 8h10l8-8 3-8-3-8-8-8z" stroke-dasharray="5 7"/>
+    </g>
+    <circle cx="24" cy="24" r="17" fill="url(#paper)"/>
+    <circle cx="24" cy="24" r="10" fill="url(#ink)"/>
+    <circle cx="24" cy="24" r="6" fill="url(#gold)"/>
+  </symbol>
+</svg>
