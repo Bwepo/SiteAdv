@@ -13,7 +13,7 @@
     <image:image>
       <image:loc>https://marianalima.adv.br/logo-horizontal.jpg</image:loc>
       <image:title>Mariana Lima Advocacia</image:title>
-      <image:caption>Advocacia especializada em Direito Ambiental, Empresarial, Tributário e Civil</image:caption>
+      <image:caption>Mariana Lima Advocacia para empresas e pessoas físicas</image:caption>
     </image:image>
   </url>
   
@@ -55,5 +55,8 @@
   <url><loc>https://marianalima.adv.br/atuacao/ambiental</loc></url>
   <url><loc>https://marianalima.adv.br/atuacao/empresarial</loc></url>
   <url><loc>https://marianalima.adv.br/atuacao/tributario</loc></url>
-  <url><loc>https://marianalima.adv.br/atuacao/civil</loc></url>
+  <url><loc>https://marianalima.adv.br/atuacao/previdenciario</loc></url>
+  <url><loc>https://marianalima.adv.br/empresas</loc></url>
+  <url><loc>https://marianalima.adv.br/pessoas-fisicas</loc></url>
+  <url><loc>https://marianalima.adv.br/assessoria-mensal</loc></url>
 </urlset>
