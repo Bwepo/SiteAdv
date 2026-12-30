@@ -16,6 +16,21 @@
       }
     }(window.location))
   </script>
+  <!-- Papel do site no primeiro quadro, antes do React. O painel e os relatórios ficam fora. -->
+  <script>
+    (function (root, path) {
+      if (/^\/(admin|relatorio)(\/|$)/.test(path)) return;
+      root.setAttribute('data-ml-site', '');
+      try {
+        if (!/^\/(blog|conteudos)(\/|$)/i.test(path) && localStorage.getItem('ml-public-mode') === 'dark')
+          root.classList.add('dark');
+      } catch (e) { /* Sem armazenamento local, vale o modo claro. */ }
+    }(document.documentElement, window.location.pathname))
+  </script>
+  <style>
+    html[data-ml-site], html[data-ml-site] body { background: #f9f6ee; transition: none }
+    html[data-ml-site].dark, html[data-ml-site].dark body { background: #141415 }
+  </style>
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 
   <!-- Primary Meta Tags -->
@@ -96,8 +111,8 @@
   <!-- Performance hints -->
   <meta http-equiv="x-dns-prefetch-control" content="on" />
 
-  <script type="module" crossorigin src="/assets/index-BRRMEv47.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-C7EFLmtP.css">
+  <script type="module" crossorigin src="/assets/index-CXzshBuc.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-C8pLARlp.css">
 </head>
 
 <body>

@@ -1,0 +1,1 @@
+function t(){var r;if(typeof window>"u"||!window.WebGL2RenderingContext||!window.IntersectionObserver)return!1;const{connection:e}=navigator;return e!=null&&e.saveData||(r=e==null?void 0:e.effectiveType)!=null&&r.includes("2g")?!1:!matchMedia("(prefers-reduced-motion: reduce)").matches}export{t as c};

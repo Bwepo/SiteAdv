@@ -1,0 +1,1 @@
+import{a as u,j as c,L as i,m as s}from"./index-CXzshBuc.js";function l({source:a,destination:n,...t}){const r=u();return c.jsx(i,{...t,onClick:e=>{e.defaultPrevented||e.button!==0||e.metaKey||e.altKey||e.shiftKey||e.ctrlKey||(e.preventDefault(),s(document.querySelector(a),n,()=>r(t.to,{replace:t.replace,state:t.state})))}})}export{l as S};
